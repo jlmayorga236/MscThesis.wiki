@@ -20,6 +20,6 @@ Para clonar un repositorio bastara con:
 	$ git clone https://github.com/libgit2/libgit2
 ## Subir Archivos al Repositorio
 Para subir un archivo es necesario que se ejecuten las siguentes 3 secuencias de comandos:
-	git add archivo
-	git commit -m "comentario"
-	git push
+	    git add archivo
+	    git commit -m "comentario"
+	    git push

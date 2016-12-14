@@ -9,9 +9,9 @@ Para instalar Git en ubuntu con apt-get se pueden usar los siguentes comandos:
 ## Crear y Clonar Repositorios
 Para crear un repositorio en Github (tendras que tener cuenta) tienes que usar:
 
-  $ touch README.md
-  $ git init
-  $ git add README.md
-  $ git commit -m "comentario"
-  $ git remote add origin https://github.com/LuchoCastillo/Repositorio.git
-  $ git push -u origin master
+   $ touch README.md
+   $ git init
+   $ git add README.md
+   $ git commit -m "comentario"
+   $ git remote add origin https://github.com/LuchoCastillo/Repositorio.git
+   $ git push -u origin master
